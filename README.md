@@ -60,6 +60,8 @@ Security, Firewall Technologies, VPN and Cybersecurity.
 - GitHub
 - Linux Command Line
 - Debugging Tools
+-  Wireshark
+-  Nmap
 
 ---
 
